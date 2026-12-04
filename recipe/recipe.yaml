@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: jujutsu
-  version: "0.47.1"
+  version: "0.48.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/jj-vcs/jj/archive/v${{ version }}.tar.gz
-  sha256: 838fb5ddbf474ccee6639ce68835cedf88c8285b5c812599c56688286fb0b7a6
+  sha256: 2d93a81fdec6ea90e40dc50f781bbdab0b91cfbf47724b37ffdfec23f8b71a52
 
 build:
   number: 0
